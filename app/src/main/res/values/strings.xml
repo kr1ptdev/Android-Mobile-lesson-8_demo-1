@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SoundPool demo</string>
+    <string name="play_bell">Play bell sound</string>
+    <string name="play_hammer">Play hammer sound</string>
+    <string name="bell_title">Bell sound</string>
+    <string name="bell_subtitle">Tone 880 Hz, 1.2 s</string>
+    <string name="hammer_title">Hammer blows</string>
+    <string name="hammer_subtitle">Tone 180 Hz, 0.25 s</string>
+    <string name="config">Configure streams</string>
+    <string name="bell_section">Bell sound</string>
+    <string name="hammer_section">Hammer blows</string>
+    <string name="left_volume">Left volume</string>
+    <string name="right_volume">Right volume</string>
+    <string name="playback_rate">Playback rate</string>
+    <string name="dialog_title">Stream configuration</string>
+    <string name="cancel">Cancel</string>
+    <string name="apply">Apply</string>
+</resources>
